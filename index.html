@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Batalla de Talentos – SENA</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="CSS/Batalla_Talentos.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bt-navbar fixed-top">
+    <div class="container">
+      <a class="navbar-brand brand-logo" href="#"><span class="star-icon">★</span> Batalla de Talentos</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-2">
+          <li class="nav-item"><a class="nav-link" href="#evento">El Evento</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cuentos">Cuentos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#baile">Baile</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="#autor">Autor</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero-section d-flex align-items-center justify-content-center text-center" id="inicio">
+    <div class="curtain curtain-left"></div>
+    <div class="curtain curtain-right"></div>
+    <div class="hero-content position-relative z-1">
+      <p class="hero-eyebrow">SENA · 2024</p>
+      <h1 class="hero-title">BATALLA<br/><span class="gold">DE TALENTOS</span></h1>
+      <p class="hero-subtitle">Un escenario donde la imaginación compite, la palabra transforma<br/>y el movimiento enamora.</p>
+      <div class="hero-badges d-flex gap-3 justify-content-center flex-wrap mt-4">
+        <span class="badge-pill"><i class="bi bi-book-half me-2"></i>Cuentos</span>
+        <span class="badge-pill"><i class="bi bi-music-note-beamed me-2"></i>Baile</span>
+        <span class="badge-pill"><i class="bi bi-star-fill me-2"></i>Talento</span>
+      </div>
+      <a href="#evento" class="btn-gold mt-5 d-inline-block">Explorar el evento <i class="bi bi-arrow-down ms-1"></i></a>
+    </div>
+    <div class="hero-spotlight"></div>
+  </header>
+
+  <!-- SOBRE EL EVENTO -->
+  <section class="section-dark" id="evento">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-6">
+          <p class="section-eyebrow">¿Qué es?</p>
+          <h2 class="section-title">Un escenario para<br/><span class="gold">brillar</span></h2>
+          <p class="body-text mt-3">La <strong>Batalla de Talentos</strong> es el encuentro donde aprendices del SENA demuestran que el arte no tiene límites. Dos disciplinas, un solo propósito: inspirar.</p>
+          <p class="body-text">Durante la jornada, participantes de distintas fichas se enfrentaron en dos categorías: la magia de los <em>cuentos orales</em> y la energía del <em>baile folclórico</em>, llenando el auditorio de emoción y cultura colombiana.</p>
+          <div class="row mt-4 g-3">
+            <div class="col-6"><div class="stat-card"><span class="stat-num">2</span><span class="stat-label">Categorías</span></div></div>
+            <div class="col-6"><div class="stat-card"><span class="stat-num">10+</span><span class="stat-label">Participantes</span></div></div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="event-img-wrap">
+            <img src="IMG/Foto 8.jpeg" alt="Baile en la Batalla de Talentos" class="img-fluid rounded-event" />
+            <div class="img-glow"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUENTOS -->
+  <section class="section-mid" id="cuentos">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-eyebrow">Competencia</p>
+        <h2 class="section-title">Los <span class="gold">Cuentos</span></h2>
+        <p class="body-text mx-auto" style="max-width:600px;">Tres narraciones que viajaron desde lo cósmico hasta lo más profundo del alma humana.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="story-card" data-story="0">
+            <div class="story-img-wrap">
+              <img src="IMG/Foto 2.jpeg" alt="El planeta de los ex" />
+              <div class="story-overlay"><button class="read-btn" data-bs-toggle="modal" data-bs-target="#modalCuento" data-index="0">Leer más <i class="bi bi-arrow-right"></i></button></div>
+            </div>
+            <div class="story-body">
+              <span class="story-tag">🪐 Ciencia ficción</span>
+              <h3 class="story-title">El Planeta de los Ex</h3>
+              <p class="story-excerpt">En un rincón olvidado del universo existe un planeta habitado únicamente por aquellos que alguna vez amaron y perdieron. Un mundo donde los recuerdos flotan como satélites y el tiempo no sana, simplemente orbita.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="story-card" data-story="1">
+            <div class="story-img-wrap">
+              <img src="IMG/Foto 5.jpeg" alt="La estrella que dio su luz" />
+              <div class="story-overlay"><button class="read-btn" data-bs-toggle="modal" data-bs-target="#modalCuento" data-index="1">Leer más <i class="bi bi-arrow-right"></i></button></div>
+            </div>
+            <div class="story-body">
+              <span class="story-tag">⭐ Fábula</span>
+              <h3 class="story-title">La Estrella que Dio su Luz</h3>
+              <p class="story-excerpt">Había una vez una estrella que decidió apagarse para que los demás pudieran ver. Su sacrificio iluminó caminos que nunca habrían encontrado la oscuridad de no ser por su amor infinito.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="story-card" data-story="2">
+            <div class="story-img-wrap">
+              <img src="IMG/Foto 3.jpeg" alt="El consejo del abuelo" />
+              <div class="story-overlay"><button class="read-btn" data-bs-toggle="modal" data-bs-target="#modalCuento" data-index="2">Leer más <i class="bi bi-arrow-right"></i></button></div>
+            </div>
+            <div class="story-body">
+              <span class="story-tag">👴 Cuento</span>
+              <h3 class="story-title">El Consejo del Abuelo</h3>
+              <p class="story-excerpt">Un abuelo sabio reunió a sus nietos una tarde y les dijo: "El camino de las cosas no siempre es recto, pero si caminas con honestidad, cada curva te llevará a donde necesitas estar."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal de Cuento -->
+  <div class="modal fade" id="modalCuento" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bt-modal">
+        <div class="modal-header border-0">
+          <h5 class="modal-title gold" id="modalCuentoTitle"></h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="modalCuentoBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BAILE -->
+  <section class="section-dark" id="baile">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-eyebrow">Competencia</p>
+        <h2 class="section-title">El <span class="gold">Baile</span></h2>
+        <p class="body-text mx-auto" style="max-width:600px;">Faldas que giran, pies que hablan y un escenario convertido en tierra colombiana. El baile folclórico encendió cada rincón del auditorio.</p>
+      </div>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7">
+          <div class="dance-grid">
+            <img src="IMG/Foto 8.jpeg" class="dance-main" alt="Baile folclórico" />
+            <img src="IMG/Foto 9.jpeg" class="dance-sec" alt="Grupo de baile" />
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="dance-info">
+            <h3 class="subsection-title mb-3">Folclor vivo en el escenario</h3>
+            <p class="body-text">Los grupos de baile presentaron coreografías tradicionales colombianas con trajes típicos, demostrando meses de ensayo, disciplina y amor por la cultura nacional.</p>
+            <p class="body-text mt-3">El auditorio se transformó en una plaza de pueblo: el público aplaudía al ritmo, las faldas rosadas giraban bajo las luces de colores y la bandera de Colombia ondeaba orgullosa al fondo del escenario.</p>
+            <div class="dance-tags mt-4 d-flex flex-wrap gap-2">
+              <span class="dtag">🎶 Música en vivo</span>
+              <span class="dtag">👗 Trajes típicos</span>
+              <span class="dtag">🇨🇴 Folclor colombiano</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="section-gallery" id="galeria">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-eyebrow">Momentos</p>
+        <h2 class="section-title">La <span class="gold">Galería</span></h2>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item"><img src="IMG/Foto 1.jpeg" alt="Foto 1" /><div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div></div>
+        <div class="gallery-item"><img src="IMG/Foto 2.jpeg" alt="Foto 2" /><div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div></div>
+        <div class="gallery-item"><img src="IMG/Foto 3.jpeg" alt="Foto 3" /><div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div></div>
+        <div class="gallery-item"><img src="IMG/Foto 4.jpeg" alt="Foto 4" /><div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div></div>
+        <div class="gallery-item"><img src="IMG/Foto 5.jpeg" alt="Foto 5" /><div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div></div>
+        <div class="gallery-item"><img src="IMG/Foto 6.jpeg" alt="Foto 6" /><div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div></div>
+        <div class="gallery-item"><img src="IMG/Foto 7.jpeg" alt="Foto 7" /><div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div></div>
+        <div class="gallery-item"><img src="IMG/Foto 8.jpeg" alt="Foto 8" /><div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div></div>
+        <div class="gallery-item"><img src="IMG/Foto 9.jpeg" alt="Foto 9" /><div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div></div>
+        <div class="gallery-item"><img src="IMG/Foto 10.jpeg" alt="Foto 10" /><div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lbClose"><i class="bi bi-x-lg"></i></button>
+    <button class="lb-nav lb-prev" id="lbPrev"><i class="bi bi-chevron-left"></i></button>
+    <img src="" alt="" id="lbImg" />
+    <button class="lb-nav lb-next" id="lbNext"><i class="bi bi-chevron-right"></i></button>
+  </div>
+
+  <!-- AUTOR -->
+  <section class="section-dark" id="autor">
+    <div class="container">
+      <div class="author-card mx-auto text-center">
+        <div class="author-avatar"><i class="bi bi-person-circle"></i></div>
+        <h2 class="author-name">Juan Sebastián<br/><span class="gold">Rojas Guiza</span></h2>
+        <p class="author-role">Cronista del evento · SENA</p>
+        <p class="body-text mt-3" style="max-width:500px;margin:0 auto;">Testigo y narrador de una noche donde el talento colombiano demostró que el arte vive, respira y transforma. Esta página es su memoria digital.</p>
+        <div class="author-stars mt-4">★ ★ ★ ★ ★</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bt-footer text-center">
+    <p class="mb-1"><span class="gold">★ Batalla de Talentos</span> · SENA · 2024</p>
+    <p class="footer-sub">Página creada por Juan Sebastián Rojas Guiza</p>
+  </footer>
+
+  <!-- ─── BOTÓN TOGGLE MODO OSCURO/CLARO ─── -->
+  <button
+    class="theme-toggle"
+    id="themeToggle"
+    aria-label="Activar modo claro"
+    data-tooltip="Modo claro"
+  >
+    <i class="bi bi-moon-stars-fill icon-moon"></i>
+    <i class="bi bi-sun-fill icon-sun"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="JS/Batalla_Talentos.js"></script>
+</body>
+</html>
